@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Price Action &amp; Volume Analysis Masterclass | KR Market Gurukul</title>
+<meta name="description" content="A two-hour live educational masterclass on price action and volume analysis for Nifty and Bank Nifty charts with Bhushan Kanathe. Hindi + English. ₹9.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Inter+Tight:wght@300;400;500;600;700&family=Mrs+Saint+Delafield&display=swap">
+<link rel="preload" href="..../lp/v2/bhushan-suit-560.webp" as="image">
+
+<style>
+:root{--ink:#232323;--ink2:#2F2F2F;--blue:#305EFF;--lime:#D8FDB4;--lime2:#C6F58F;--gray:#EBEBEB;--line:#2F2F2F;--soft:#E6EFF4;--mute:#5E5E5E}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Inter Tight",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff;font-size:16px;line-height:1.45;padding-bottom:0;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.disp{font-family:"League Gothic","Arial Narrow",Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:0;line-height:.88}
+.blue{color:var(--blue)}
+.sig{font-family:"Mrs Saint Delafield",cursive;color:var(--blue);text-transform:none;font-weight:400;line-height:1}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.sec{padding:44px 0}
+.small-up{font-size:12px;line-height:1.35;text-transform:uppercase;letter-spacing:.01em}
+.rule{border-top:1px solid var(--line)}
+/* buttons: Razorpay-style black block button with sparkle */
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border-radius:6px;background:var(--ink);color:#fff;font:600 17px/1.1 "Inter Tight",Arial,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .2s}
+.btn .sp{width:18px;height:18px;flex:0 0 18px;fill:currentColor}
+.btn.cta .sp{animation:spin 2.2s ease-in-out infinite}
+@keyframes spin{0%,55%{transform:rotate(0) scale(1)}75%{transform:rotate(90deg) scale(1.25)}100%{transform:rotate(90deg) scale(1)}}
+.btn:hover{transform:translateY(-2px)}
+.btn.lime{background:var(--lime);color:var(--ink)}
+.btn.blueb{background:var(--blue)}
+.btn.full{width:100%;max-width:440px}
+.btn.cta::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 2.2s ease-in-out infinite;z-index:-1;pointer-events:none}
+.btn.cta.full{animation:pulse 2.2s ease-in-out infinite}
+@keyframes shine{0%,35%{left:-60%}75%,100%{left:130%}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(48,94,255,.5)}70%,100%{box-shadow:0 0 0 12px rgba(48,94,255,0)}}
+@keyframes ringl{0%{box-shadow:0 0 0 0 rgba(216,253,180,.7)}70%,100%{box-shadow:0 0 0 12px rgba(216,253,180,0)}}
+.btn.cta.lime{animation:pulse 2.2s ease-in-out infinite,ringl 2.2s ease-out infinite}
+.btn:focus-visible,summary:focus-visible,.ctrl button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.note{font-size:13px;color:var(--mute);margin-top:9px}
+.center{text-align:center}
+
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:1240px;margin:0 auto;padding:8px 14px}
+header.top img{height:28px;width:auto}
+header.top .reg{font-size:10.5px;text-align:center;line-height:1.2;text-transform:uppercase}
+header.top .reg b{display:block;font-size:12px}
+header.top .btn{min-height:40px;padding:0 12px;font-size:13.5px;border-radius:5px;gap:6px}
+header.top .btn .sp{width:14px;height:14px;flex-basis:14px}
+
+/* hero */
+.hero{position:relative;padding:18px 0 0;overflow:hidden}
+.hero .eyebrow{display:inline-block;font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);padding:5px 9px;border-radius:3px}
+.hero .eyebrow i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff4d4f;margin-right:6px;vertical-align:1px;animation:blink 1.2s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-size:17.4vw;margin:12px 0 0;position:relative;z-index:1}
+.hero h1 span{display:block;white-space:nowrap}
+.hero h1 .l2{font-size:.79em}
+.hero .sub{font-size:12.5px;line-height:1.38;text-transform:uppercase;max-width:330px;margin:12px 0 0;position:relative;z-index:3}
+.stage{position:relative;height:300px;margin:-6px auto 0;max-width:520px}
+.stage .disc{position:absolute;left:50%;bottom:0;width:250px;height:250px;transform:translateX(-50%);background:var(--blue);clip-path:polygon(0 18%,14% 0,30% 14%,50% 0,70% 14%,86% 0,100% 18%,100% 100%,0 100%);z-index:0}
+.stage img.me{position:absolute;left:50%;bottom:0;height:290px;width:auto;transform:translateX(-50%);z-index:2;filter:drop-shadow(0 14px 20px rgba(0,0,0,.25))}
+.stage .name{position:absolute;left:50%;top:44%;transform:translateX(-50%) rotate(-10deg);font-size:76px;z-index:3;pointer-events:none;white-space:nowrap;text-shadow:0 2px 0 #fff}
+.orbit{position:absolute;inset:-4px -8px 0;pointer-events:none}
+.orbit .ob{position:absolute;left:0;top:0;will-change:transform}
+.cred{background:var(--ink);color:#fff;border-radius:4px;padding:7px 10px;text-align:left;width:max-content;box-shadow:0 10px 22px rgba(0,0,0,.2)}
+.cred:nth-child(3n){background:var(--blue)}
+.cred b{display:block;font-family:"League Gothic",Impact,sans-serif;font-weight:400;font-size:21px;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+.cred small{display:block;font-size:10.5px;opacity:.8;line-height:1.2;margin-top:1px}
+.orbit .obj{width:76px;height:auto;filter:drop-shadow(0 10px 14px rgba(0,0,0,.25))}
+.hero .grid{border-top:1px solid var(--line);position:relative;z-index:3;background:#fff}
+.who{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.who b{font-family:"League Gothic",Impact,sans-serif;font-weight:400;font-size:26px;text-transform:uppercase;line-height:1}
+.who span{font-size:11.5px;text-transform:uppercase}
+.det{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.det div{display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 4px;font-size:13px;font-weight:600;text-align:center;line-height:1.15;border-left:1px solid var(--line)}
+.det div:first-child+div{border-left:0}
+.det .dt{grid-column:1/-1;border-left:0;border-bottom:1px solid var(--line);background:var(--ink);color:#fff;font-size:15px;padding:12px}
+.det svg{width:17px;height:17px;flex:0 0 17px;stroke:var(--blue);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.det .dt svg{stroke:var(--lime)}
+.hero .cta-wrap{padding:16px 0 26px;text-align:center}
+
+/* section heads */
+.h2{font-size:clamp(50px,14vw,120px)}
+.lead{font-size:15.5px;color:var(--mute);margin-top:10px;max-width:560px}
+/* learn */
+.learn{padding:36px 0 30px}
+.pts{margin-top:18px;border-top:1px solid var(--line)}
+.pt{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.pt .ic{width:76px;height:76px;border-radius:50%;background:var(--soft);border:2px solid var(--blue);display:flex;align-items:center;justify-content:center;position:relative}
+.pt .ic img{width:90%;height:auto}
+.pt .ic::after{content:attr(data-n);position:absolute;top:-2px;right:-2px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--lime);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.pt h3{font-family:"League Gothic",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:28px;line-height:.95;letter-spacing:.005em}
+.pt p{font-size:14.5px;color:#444;margin-top:3px;line-height:1.35}
+/* markets marquee */
+.markets{margin-top:18px}
+.markets small{display:block;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.mq{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin:0 -18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq .tr{display:flex;gap:10px;width:max-content;animation:mq 16s linear infinite}
+.mk{position:relative;overflow:hidden;background:var(--blue);color:#fff;border-radius:8px;padding:12px 20px;font-size:17px;font-weight:700;white-space:nowrap;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px rgba(48,94,255,.3)}
+.mk::after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shine 2.6s ease-in-out infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* students */
+.students{background:var(--gray);position:relative;overflow:hidden;padding:40px 0 34px}
+.students .bg{position:absolute;left:-10px;top:96px;font-size:200px;color:#fff;opacity:.9;z-index:0;white-space:nowrap;pointer-events:none}
+.students .wrap{position:relative;z-index:1}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 18px 8px;margin:20px -18px 0;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.vid{flex:0 0 58%;max-width:240px;scroll-snap-align:center;position:relative;background:var(--ink);padding:0 0 12px;cursor:pointer;color:#fff}
+.vid:nth-child(odd){background:var(--blue)}
+.vid:nth-child(3n){margin-top:28px}
+.vid .th{position:relative;aspect-ratio:9/13;background:#3a3a3a center/cover no-repeat;clip-path:polygon(0 0,18% 7%,34% 0,50% 7%,66% 0,82% 7%,100% 0,100% 93%,82% 100%,66% 93%,50% 100%,34% 93%,18% 100%,0 93%);margin:10px 10px 10px}
+.vid .pl{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--lime);z-index:2;display:flex;align-items:center;justify-content:center}
+.vid .pl::before{content:"";border-left:17px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.vid span{display:block;padding:0 12px;font-size:20px;font-weight:700;line-height:1.05;letter-spacing:-.02em}
+.vid:nth-child(even) span{color:var(--lime)}
+.vid em{display:flex;justify-content:space-between;padding:8px 12px 0;margin:8px 12px 0 12px;padding:8px 0 0;border-top:1px solid rgba(255,255,255,.4);font-style:normal;font-size:11.5px}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
+.prog{display:flex;align-items:center;gap:12px;margin-top:14px}
+.prog small{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.prog .bar{flex:1;height:8px;border:1px solid var(--ink);position:relative}
+.prog .bar i{position:absolute;left:0;top:0;bottom:0;width:16%;background:var(--blue);transition:left .4s}
+.ctrl{display:flex;gap:6px}
+.ctrl button{width:38px;height:38px;border:1px solid var(--ink);background:#fff;font:600 16px/1 "Inter Tight",Arial;cursor:pointer;border-radius:4px}
+.ctrl button:last-child{background:var(--lime)}
+/* mentor */
+.mentor{background:var(--lime);position:relative;padding:36px 0 34px;overflow:hidden}
+.mentor::before,.mentor::after{content:"";position:absolute;background:rgba(35,35,35,.85);z-index:0}
+.mentor::before{left:0;right:0;top:22px;height:1px}
+.mentor::after{top:0;bottom:0;left:7px;width:1px}
+.mentor .wrap{position:relative;z-index:1}
+.mentor .h2 .sig{font-size:.55em;display:inline-block;margin:0 -.05em;transform:translateY(.12em)}
+.mcard{background:var(--blue);color:#fff;margin-top:18px;position:relative;overflow:hidden;max-width:420px}
+.mcard .ph{height:250px;display:flex;align-items:flex-end;justify-content:center;position:relative;background:radial-gradient(circle at 50% 78%,rgba(255,255,255,.25),transparent 60%)}
+.mcard .ph::before{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.35)}
+.mcard .ph img{height:100%;width:auto;position:relative;z-index:1}
+.mcard .tagl{position:absolute;left:16px;top:16px;z-index:2;font-family:"League Gothic",Impact,sans-serif;text-transform:uppercase;font-size:24px;line-height:.9;color:var(--lime)}
+.mcard .nm{background:#fff;color:var(--ink);margin:-28px 14px 0;position:relative;z-index:2;padding:10px 12px}
+.mcard .nm b{display:block;font-family:"League Gothic",Impact,sans-serif;font-weight:400;font-size:30px;text-transform:uppercase;line-height:1}
+.mcard .nm span{font-size:12px;font-weight:600;text-transform:uppercase}
+.mst{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:12px 8px 14px;text-align:center}
+.mst span{font-size:10px;line-height:1.2;opacity:.9;padding:0 2px}
+.mst b{display:block;font-family:"League Gothic",Impact,sans-serif;font-weight:400;font-size:22px;color:var(--lime);line-height:1;margin-bottom:2px}
+.bio{margin-top:18px}
+.bio p{font-size:19px;line-height:1.4;font-weight:300;letter-spacing:-.01em}
+.bio p b{font-weight:600}
+.bio mark{background:var(--ink);color:var(--lime);padding:0 4px;font-weight:600}
+.bio .reg{margin-top:12px;font-size:12px;font-weight:600;text-transform:uppercase}
+/* included */
+.inc{padding:38px 0 34px}
+.inc .h2{font-size:clamp(44px,12.4vw,110px)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:16px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.card{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 10px 12px;position:relative}
+.card .im{height:76px;display:flex;align-items:center;justify-content:center;margin-bottom:6px;background:var(--soft)}
+.card .im img{height:100%;width:auto}
+.card .n{position:absolute;top:10px;left:10px;font-size:10px;font-weight:700;background:var(--blue);color:#fff;padding:2px 6px}
+.card h3{font-size:14.5px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.ill{font-size:11px;color:var(--mute);margin-top:6px;text-align:right}
+.offer{background:var(--ink);color:#fff;padding:16px;margin-top:12px;position:relative;overflow:hidden}
+.orow{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.orow small{font-size:12.5px;text-transform:uppercase;line-height:1.3}
+.offer .price{font-family:"League Gothic",Impact,sans-serif;font-size:78px;line-height:.85;color:var(--lime)}
+.offer .btn{width:100%}
+.offer .note{color:rgba(255,255,255,.7);text-align:center}
+/* final */
+.final{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:38px 0 34px;position:relative}
+.final .h2{font-size:clamp(46px,12.6vw,110px)}
+.final .h2 .sig{font-size:.62em;display:inline-block;margin:0 .08em;transform:translateY(.08em) rotate(-6deg)}
+.final .lead{color:var(--ink)}
+.fcard{margin-top:18px;border:1px solid var(--line);background:#fff;position:relative;box-shadow:8px 8px 0 var(--blue)}
+.fcard .when{display:flex;justify-content:space-between;align-items:center;padding:14px;border-bottom:1px solid var(--line)}
+.fcard .when small{display:block;font-size:11px;text-transform:uppercase;font-weight:600;color:var(--mute)}
+.fcard .when b{display:block;font-size:19px;font-weight:700;letter-spacing:-.02em}
+.fcard .when .p{font-family:"League Gothic",Impact,sans-serif;font-size:60px;line-height:.85;color:var(--blue)}
+.fcard ul{list-style:none;padding:12px 14px;display:grid;gap:8px}
+.fcard li{display:flex;gap:9px;align-items:center;font-size:14.5px}
+.fcard li::before{content:"✦";color:var(--blue);font-size:14px}
+.fcard .bt{padding:0 14px 14px}
+.fcard .btn{width:100%;font-size:16px}
+.fcard .meta{text-align:center;font-size:12px;text-transform:uppercase;font-weight:600;margin-top:10px}
+/* FAQ */
+.faq{padding:38px 0 30px}
+.faq .list{margin-top:16px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0;font-size:17.5px;font-weight:400;letter-spacing:-.01em;line-height:1.3}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:0 0 34px;height:34px;border:1px solid var(--ink);border-radius:4px;position:relative;transition:background .2s}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;background:var(--ink)}
+.faq summary i::after{transform:rotate(90deg);transition:transform .2s}
+.faq details[open] summary i{background:var(--blue);border-color:var(--blue)}
+.faq details[open] summary i::before,.faq details[open] summary i::after{background:#fff}
+.faq details[open] summary i::after{transform:rotate(0)}
+.faq details p{color:#444;padding:0 46px 16px 0;font-size:15.5px;font-weight:300}
+/* footer */
+footer{background:var(--blue);color:rgba(255,255,255,.85);padding:34px 0 100px;font-size:12.5px;line-height:1.6}
+footer .big{font-size:clamp(54px,15vw,140px);color:#fff;line-height:.86}
+footer .logo{background:#fff;display:inline-block;padding:6px 10px;margin:16px 0 10px}
+footer .logo img{height:28px;width:auto}
+footer .id{color:#fff;font-size:13.5px}
+footer .links{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+footer .links a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.7);padding:6px 10px;font-size:12.5px}
+footer .disc p{margin-bottom:9px}
+footer b{color:#fff}
+/* sticky */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 10px 9px 14px;border-top:3px solid var(--blue)}
+.sticky>div{overflow:hidden}
+.sticky small{display:flex;align-items:center;gap:6px;font-size:11px;text-transform:uppercase;color:rgba(255,255,255,.7);font-weight:600}
+.sticky .live{width:7px;height:7px;border-radius:50%;background:#ff4d4f;flex:0 0 7px;animation:blink 1.2s ease-in-out infinite}
+.sticky b{display:block;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sticky .btn{flex:0 0 auto;min-height:46px;padding:0 16px;font-size:15px;animation:ringl 1.6s ease-out infinite}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.side{display:none}
+@media (max-width:360px){.cred b{font-size:18px}.cred small{font-size:9.5px}.orbit .obj{width:62px}.det div{font-size:12px}.pt .ic{width:64px;height:64px}.pt h3{font-size:24px}.pt p{font-size:13.5px}header.top .reg{display:none}}
+@media (min-width:760px){
+  .sec,.learn,.inc,.final,.faq,.mentor,.students{padding-top:80px;padding-bottom:72px}
+  .hero{padding-top:30px}
+  .hero .top2{display:grid;grid-template-columns:1fr auto;align-items:end}
+  .hero h1{font-size:clamp(110px,11vw,180px);text-align:center}
+  .hero h1 .l2{font-size:1em}
+  .hero .sub{position:absolute;right:48px;top:470px;text-align:right;max-width:250px}
+  .stage{height:460px;max-width:900px;margin-top:-110px}
+  .stage .disc{width:380px;height:380px}
+  .stage img.me{height:460px}
+  .stage .name{font-size:130px}
+  .cred{padding:10px 14px}.cred b{font-size:28px}.cred small{font-size:12px}
+  .orbit .obj{width:140px}
+  .hero .grid{max-width:760px;margin:0 auto;border:1px solid var(--line)}
+  .who{padding:12px 16px}
+  .side{display:block;position:absolute;top:340px;font-size:12px;writing-mode:vertical-rl;transform:rotate(180deg);z-index:4}
+  .side.l{left:14px}.side.r{right:14px;transform:none}
+  .pts{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+  .pt .ic{width:100px;height:100px}
+  .students .bg{font-size:420px;top:40px}
+  .vid{flex:0 0 230px}
+  .mentor .inner{display:grid;grid-template-columns:400px 1fr;gap:60px;align-items:center}
+  .mentor::after{left:60px}
+  .bio p{font-size:26px}
+  .cards{grid-template-columns:repeat(4,1fr)}
+  .card .im{height:130px}
+  .offer{max-width:560px;margin:16px auto 0}
+  .final .inner{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}
+  .faq .inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+  .faq summary{font-size:22px}
+  .sticky{left:50%;right:auto;transform:translateX(-50%);bottom:12px;width:min(640px,94vw);border-radius:8px;border:0;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+}
+@media (prefers-reduced-motion:reduce){.btn.cta::after,.mk::after{display:none}.btn,.btn .sp,.mq .tr,.sticky .btn,.live,.hero .eyebrow i{animation:none!important}.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="sp" viewBox="0 0 24 24"><path d="M12 1.5c.5 5.6 4.9 10 10.5 10.5-5.6.5-10 4.9-10.5 10.5C11.5 16.9 7.1 12.5 1.5 12 7.1 11.5 11.5 7.1 12 1.5z"/></symbol></defs></svg>
+
+<header class="top"><div class="bar">
+  <img src="../img/KR-new-logo-300x96.png" srcset="../img/KR-new-logo-300x96.png 1x, ../img/KR-new-logo-600x192.png 2x" alt="KR Market Gurukul" width="88" height="28">
+  <div class="reg">SEBI Reg. No.<b>INH000024514</b></div>
+  <a href="#book" class="btn cta" data-lp-buy="header"><svg class="sp"><use href="#sp"/></svg>Book Now — ₹9</a>
+</div></header>
+
+<!-- SECTION 01 HERO -->
+<section class="hero" id="book">
+  <span class="side l small-up">Price Action · Volume Analysis</span><span class="side r small-up">Live Every Tuesday · 9 PM IST</span>
+  <div class="wrap">
+    <span class="eyebrow"><i></i>Live Price Action &amp; Volume Analysis Masterclass</span>
+    <h1 class="disp"><span>Read the Market.</span><span class="blue l2">Not Just the Signals.</span></h1>
+    <p class="sub">Learn a 15-minute daily routine for studying Nifty &amp; Bank Nifty charts using price action and volume analysis.</p>
+    <div class="stage">
+      <div class="disc"></div>
+      <img class="me" src="..../lp/v2/bhushan-suit-560.webp" srcset="..../lp/v2/bhushan-suit-560.webp 560w, ../lp/v2/bhushan-suit-900.webp 900w" sizes="(min-width:760px) 520px, 330px" alt="Bhushan Kanathe" width="560" height="505" fetchpriority="high">
+      <span class="name sig" aria-hidden="true">Bhushan</span>
+      <div class="orbit" id="orbit">
+        <div class="ob cred"><b>15+ Years</b><small>Stock Market Experience</small></div>
+        <img class="ob obj" src="..../lp/v2/float-books.webp" alt="" width="400" height="287" aria-hidden="true">
+        <div class="ob cred"><b>MBA</b><small>Finance</small></div>
+        <div class="ob cred"><b>Former</b><small>Investment Banker</small></div>
+        <img class="ob obj" src="..../lp/v2/float-tablet.webp" alt="" width="400" height="301" aria-hidden="true">
+        <div class="ob cred"><b>SEBI-Registered</b><small>Research Analyst</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="wrap">
+      <div class="who"><b>Bhushan Kanathe</b><span>SEBI Reg. No. INH000024514</span></div>
+    </div>
+    <div class="det">
+      <div class="dt"><svg viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg>Tuesday, 29th December 2026</div>
+      <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>9 PM IST</div>
+      <div><svg viewBox="0 0 24 24"><path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9"/></svg>2-Hour Live Class</div>
+      <div><svg viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c1 4 4 7 7 8M11 5c-1 4-4 7-7 8M13 21l4-9 4 9M14.5 18h5"/></svg>Hindi + English</div>
+    </div>
+    <div class="wrap cta-wrap">
+      <a href="#book" class="btn full cta" data-lp-buy="hero"><svg class="sp"><use href="#sp"/></svg>Book My Seat — ₹9</a>
+      <p class="note">Masterclass + four included benefits</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 02 LEARN -->
+<section class="learn rule"><div class="wrap rv">
+  <h2 class="disp h2">What to Look for <span class="blue">Before Making a Trade</span></h2>
+  <p class="lead">A structured way to study charts, understand market movements and put risk in perspective.</p>
+  <div class="pts">
+    <div class="pt"><span class="ic" data-n="01"><img src="..../lp/v2/m/s02-01-price-action.webp" alt="Illustrative candlestick chart" width="320" height="240" loading="lazy"></span><div><h3>Read Price Action</h3><p>Understand market structure, price movements and chart setups.</p></div></div>
+    <div class="pt"><span class="ic" data-n="02"><img src="..../lp/v2/m/s02-02-volume-analysis.webp" alt="Illustrative price chart and volume histogram" width="320" height="240" loading="lazy"></span><div><h3>Understand Volume</h3><p>See how trading volume provides context to price movements.</p></div></div>
+    <div class="pt"><span class="ic" data-n="03"><img src="..../lp/v2/m/s02-03-daily-routine.webp" alt="Clock and illustrative market chart" width="320" height="240" loading="lazy"></span><div><h3>Build a Daily Routine</h3><p>Organise your chart study into a 15-minute routine.</p></div></div>
+    <div class="pt"><span class="ic" data-n="04"><img src="..../lp/v2/m/s02-04-risk-assessment.webp" alt="Checklist and balance-scale risk assessment concept" width="320" height="240" loading="lazy"></span><div><h3>Think About Risk</h3><p>Learn how risk assessment fits into market decisions.</p></div></div>
+  </div>
+  <div class="markets"><small>Markets Covered</small>
+    <div class="mq"><div class="tr"><span class="mk">Stocks</span><span class="mk">Nifty &amp; Bank Nifty Options</span><span class="mk">Commodity &amp; Currency Derivatives</span><span class="mk" aria-hidden="true">Stocks</span><span class="mk" aria-hidden="true">Nifty &amp; Bank Nifty Options</span><span class="mk" aria-hidden="true">Commodity &amp; Currency Derivatives</span></div></div>
+  </div>
+</div></section>
+
+<!-- SECTION 03 STUDENTS (switch: SHOW_TESTIMONIALS in script) -->
+<section class="students" id="students">
+  <span class="bg disp" aria-hidden="true">Students</span>
+  <div class="wrap rv">
+    <h2 class="disp h2" id="s3h">Hear From <span class="blue">Our Students</span></h2>
+    <p class="lead" id="s3p">Get a glimpse into their experience learning with KR Market Gurukul.</p>
+    <div class="rail" id="rail" aria-label="Student videos" tabindex="0"></div>
+    <div class="prog"><small>Swipe to explore</small><div class="bar"><i id="pbar"></i></div><div class="ctrl"><button type="button" id="prev" aria-label="Previous video">&larr;</button><button type="button" id="next" aria-label="Next video">&rarr;</button></div></div>
+    <div class="center" style="margin-top:18px"><a href="#book" class="btn full blueb cta" data-lp-buy="students"><svg class="sp"><use href="#sp"/></svg>Join the Live Class — ₹9</a></div>
+  </div>
+</section>
+
+<!-- SECTION 04 MENTOR (remove this block to drop the section) -->
+<section class="mentor" id="mentor"><div class="wrap rv">
+  <div class="inner">
+    <div>
+      <h2 class="disp h2">Meet <span class="blue">Bhushan</span> Kanathe</h2>
+      <div class="mcard">
+        <div class="ph"><span class="tagl">Research<br>Analyst</span><img src="..../lp/v2/bhushan-hero-560.webp" srcset="..../lp/v2/bhushan-hero-560.webp 560w, ../lp/v2/bhushan-hero-900.webp 900w" sizes="(min-width:760px) 400px, 90vw" alt="Bhushan Kanathe" width="560" height="772" loading="lazy"></div>
+        <div class="nm"><b>Bhushan Kanathe</b><span>Research Analyst &amp; Co-founder of KR Market Gurukul</span></div>
+        <div class="mst"><span><b>15+ Yrs</b>Market experience</span><span><b>MBA</b>Finance</span><span><b>Former</b>Investment Banker</span><span><b>SEBI RA</b>Registered</span></div>
+      </div>
+    </div>
+    <div class="bio">
+      <p>Bhushan brings over <mark>15 years of market experience</mark> to his teaching, explaining <b>price action, volume and market cycles</b> through a structured approach to chart analysis.</p>
+      <p class="reg">SEBI Reg. No. INH000024514</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- SECTION 05 INCLUDED -->
+<section class="inc"><div class="wrap rv">
+  <h2 class="disp h2">One Masterclass. <span class="blue">Learning That Continues Beyond It.</span></h2>
+  <p class="lead">Your ₹9 registration includes the live two-hour class and all four additional benefits.</p>
+  <div class="cards">
+    <div class="card"><span class="n">01</span><div class="im"><img src="..../lp/v2/m/s05-01-price-action-training.webp" srcset="..../lp/v2/m/s05-01-price-action-training.webp 320w, ../lp/v2/s05-01-price-action-training.webp 640w" sizes="(min-width:760px) 200px, 120px" alt="Illustrative learning-resource mockup" width="320" height="240" loading="lazy"></div><h3>Comprehensive Price Action Training</h3></div>
+    <div class="card"><span class="n">02</span><div class="im"><img src="..../lp/v2/m/s05-02-live-doubt-resolution.webp" srcset="..../lp/v2/m/s05-02-live-doubt-resolution.webp 320w, ../lp/v2/s05-02-live-doubt-resolution.webp 640w" sizes="(min-width:760px) 200px, 120px" alt="Illustrative laptop and question bubbles" width="320" height="240" loading="lazy"></div><h3>1-Year Live Doubt Resolution</h3></div>
+    <div class="card"><span class="n">03</span><div class="im"><img src="..../lp/v2/m/s05-03-live-trading-sessions.webp" srcset="..../lp/v2/m/s05-03-live-trading-sessions.webp 320w, ../lp/v2/s05-03-live-trading-sessions.webp 640w" sizes="(min-width:760px) 200px, 120px" alt="Illustrative laptop with market chart" width="320" height="240" loading="lazy"></div><h3>1-Year Live Trading Sessions</h3></div>
+    <div class="card"><span class="n">04</span><div class="im"><img src="..../lp/v2/m/s05-04-telegram-community.webp" srcset="..../lp/v2/m/s05-04-telegram-community.webp 320w, ../lp/v2/s05-04-telegram-community.webp 640w" sizes="(min-width:760px) 200px, 120px" alt="Illustrative phone and messaging-community concept" width="320" height="240" loading="lazy"></div><h3>1-Year Premium Telegram Access</h3></div>
+  </div>
+  <p class="ill">Illustrative visuals</p>
+  <div class="offer">
+    <div class="orow"><small>2-Hour Live Masterclass<br>+ 4 Included Benefits</small><div class="price">₹9</div></div>
+    <a href="#book" class="btn lime full cta" data-lp-buy="offer"><svg class="sp"><use href="#sp"/></svg>Get My Access — ₹9</a>
+    <p class="note">Live online · Join from your phone or laptop</p>
+  </div>
+</div></section>
+
+<!-- FINAL CTA -->
+<section class="final"><div class="wrap rv">
+  <div class="inner">
+    <div>
+      <h2 class="disp h2">Your Next Step <span class="sig">towards</span> a More Structured Approach <span class="blue">to the Markets</span></h2>
+      <p class="lead">Join Bhushan for the next live masterclass.</p>
+    </div>
+    <div class="fcard">
+      <div class="when"><div><small>Next live masterclass</small><b>Tuesday, 29th December 2026</b><small>9 PM IST</small></div><div class="p">₹9</div></div>
+      <ul><li>2-hour live class with Bhushan Kanathe</li><li>Price action, volume and risk assessment</li><li>Four included benefits</li></ul>
+      <div class="bt"><a href="#book" class="btn full cta" data-lp-buy="final"><svg class="sp"><use href="#sp"/></svg>Book Tuesday's Class — ₹9</a>
+      <p class="meta">2 Hours · Hindi + English · Live Online</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- SECTION 06 FAQ -->
+<section class="faq"><div class="wrap rv">
+  <div class="inner">
+    <h2 class="disp h2">Frequently <span class="blue">Asked Questions</span></h2>
+    <div class="list">
+      <details open><summary>I already trade. Is this masterclass for me?<i></i></summary><p>Yes. The session is designed around price action, volume, chart setups and risk assessment, with an emphasis on bringing more structure to chart study.</p></details>
+      <details><summary>Can I attend if I'm a beginner?<i></i></summary><p>Yes. The masterclass introduces the core concepts as well as how they are studied in charts.</p></details>
+      <details><summary>What is price action and volume analysis?<i></i></summary><p>It is a way of studying price movements and trading volume to understand how markets behave.</p></details>
+      <details><summary>What exactly is included in the ₹9 registration?<i></i></summary><p>One two-hour live masterclass, comprehensive price action training, one year of live doubt resolution, one year of live trading sessions and one year of premium Telegram access.</p></details>
+      <details><summary>Does the 15-minute chart routine guarantee trading results?<i></i></summary><p>No. It is a routine for studying charts, not a guarantee of profits. Trading and investing involve market risk.</p></details>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="big disp">KR Market<br>Gurukul</div>
+  <div class="logo"><img src="../img/KR-new-logo-300x96.png" alt="KR Market Gurukul" width="88" height="28" loading="lazy"></div>
+  <p class="id"><b>KR Market Gurukul</b> | Research Analyst: Bhushan Kanathe | SEBI Reg. No. INH000024514</p>
+  <p>45, Central Ave, Ganjipeth, Hansapuri, Nagpur, Maharashtra 440018</p>
+  <div class="links">
+    <a href="https://krmarketgurukul.in/about-us/">About us</a>
+    <a href="https://krmarketgurukul.in/contact-us/">Contact us</a>
+    <a href="https://krmarketgurukul.in/terms-and-conditions/">Terms &amp; Conditions</a>
+    <a href="https://krmarketgurukul.in/privacy-policy-2/">Privacy Policy</a>
+    <a href="https://krmarketgurukul.in/refund-policy-3/">Refund Policy</a>
+  </div>
+  <div class="disc">
+    <p>The live masterclass is for educational purposes. It does not guarantee investment results. The ₹9 registration includes one live class and the four stated benefits. Purchase of any additional programme is optional.</p>
+    <p>Investment in securities market are subject to market risks. Read all the related documents carefully before investing. Registration granted by SEBI, membership of BASL (in case of IAs) and certification from NISM in no way guarantee performance of the intermediary or provide any assurance of returns to investors.</p>
+    <p>Student videos show individual learning experiences and are not a promise or indication of any result. Visuals of charts and benefits are illustrations.</p>
+    <p>This site is not a part of the Facebook website or Meta Platforms, Inc. and is not endorsed by Meta in any way. FACEBOOK is a trademark of Meta Platforms, Inc.</p>
+    <p>&copy; KR Market Gurukul. All rights reserved.</p>
+  </div>
+</div></footer>
+
+<div class="sticky"><div><small><i class="live"></i>Live · 9 PM IST</small><b>Tue, 29th December 2026</b></div><a href="#book" class="btn lime cta" data-lp-buy="sticky"><svg class="sp"><use href="#sp"/></svg>Book Now — ₹9</a></div>
+<script>
+(function(){
+  /* Section 3 switch: true = approved student videos, false = class preview fallback */
+  var SHOW_TESTIMONIALS = true;
+  var VIDS = [
+    ['1060030734','Vicky Verma','1986496765-5f9e52a0868a6d5e3d628cf5cfa7f72d11e40f8c80c91dadf3e0bf228a09920e-d'],
+    ['1060030797','Monty','1986496839-03c183deae2dc2e8218bf5a9d11ad8d1c02730f9f551b5e628d41b148bb2450f-d'],
+    ['1060030881','Bhaskar Agrawal','1986496893-19d9f1cb7bcdbada88eeb99f4e2a5fe05f26e3d7093783313d7142da5cda0c96-d'],
+    ['1060030911','Rajesh Makwana','1986497086-b2d490103ec5e44e148f0c9ed79b42d3fd0572daf6d2d1a216526f9bd6a0a305-d'],
+    ['1060030673','KRMG student','1986496662-c42aea998921563c593e42f514e2503236b79fcc9af980b9a904be2aeac32517-d'],
+    ['1060031099','KRMG student','1986497208-5f538372e543e714ced33051093b82499cac79c8ef13e9ede8156d158bf5e349-d']
+  ];
+  var CLASS_CLIPS = []; /* fallback: [['vimeoId','Clip title','thumbId'], ...] */
+  var rail=document.getElementById('rail');
+  var list=SHOW_TESTIMONIALS?VIDS:CLASS_CLIPS;
+  if(!SHOW_TESTIMONIALS){document.getElementById('s3h').textContent='A Look Inside the Masterclass';document.getElementById('s3p').textContent='See how Bhushan explains charts, price action and volume.';}
+  list.forEach(function(v){
+    var d=document.createElement('div');d.className='vid';d.setAttribute('role','button');d.tabIndex=0;d.setAttribute('aria-label','Play video: '+v[1]);
+    if(v[2])d.style.backgroundImage='url(https://i.vimeocdn.com/video/'+v[2]+'_400x711)';
+    var th=document.createElement('div');th.className='th';if(v[2])th.style.backgroundImage=d.style.backgroundImage;d.style.backgroundImage='';
+    var p=document.createElement('div');p.className='pl';th.appendChild(p);d.appendChild(th);var s=document.createElement('span');s.textContent=v[1];d.appendChild(s);
+    var em=document.createElement('em');em.innerHTML='<b>Student</b><b>KR Market Gurukul</b>';d.appendChild(em);
+    function play(){if(d.querySelector('iframe'))return;stop=true;var f=document.createElement('iframe');f.src='https://player.vimeo.com/video/'+v[0]+'?autoplay=1&dnt=1&title=0&byline=0&portrait=0';f.allow='autoplay; fullscreen; picture-in-picture';f.setAttribute('allowfullscreen','');f.title=v[1];th.appendChild(f);}
+    d.addEventListener('click',play);d.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});
+    rail.appendChild(d);
+  });
+  rail.addEventListener('scroll',function(){var m=rail.scrollWidth-rail.clientWidth;var pb=document.getElementById('pbar');if(pb&&m>0)pb.style.left=(rail.scrollLeft/m*84)+'%';},{passive:true});
+  function step(dir){var c=rail.querySelector('.vid');if(!c)return;var w=c.getBoundingClientRect().width+12;var max=rail.scrollWidth-rail.clientWidth;var x=rail.scrollLeft+dir*w;if(x>max+4)x=0;if(x<-4)x=max;rail.scrollTo({left:x,behavior:'smooth'});}
+  document.getElementById('prev').addEventListener('click',function(){stop=true;step(-1);});
+  document.getElementById('next').addEventListener('click',function(){stop=true;step(1);});
+  var stop=false,paused=false;
+  ['pointerdown','touchstart','focusin','mouseenter'].forEach(function(ev){rail.addEventListener(ev,function(){paused=true;},{passive:true});});
+  ['mouseleave','focusout'].forEach(function(ev){rail.addEventListener(ev,function(){paused=false;});});
+  rail.addEventListener('touchend',function(){setTimeout(function(){paused=false;},4000);});
+  var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!rm)setInterval(function(){if(!stop&&!paused&&!document.hidden)step(1);},1000);
+  /* hero orbit: items circle the photo, pass behind him on the top half */
+  var orb=document.getElementById('orbit');
+  if(orb){var obs=[].slice.call(orb.querySelectorAll('.ob')),n=obs.length,T=26000,t0=performance.now();
+    function place(now){var r=orb.getBoundingClientRect(),W=r.width,H=r.height;
+      var rx=W/2-(W<500?50:95),ry=H*(W<500?.30:.30),cx=W/2,cy=H*.60;
+      var base=rm?0:((now-t0)/T)*Math.PI*2;
+      obs.forEach(function(el,i){var a=base+i*2*Math.PI/n+Math.PI/12,sn=Math.sin(a),x=cx+rx*Math.cos(a),y=cy+ry*sn;
+        var k=.78+.22*(sn+1)/2;el.style.transform='translate(-50%,-50%) translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px) scale('+k.toFixed(3)+')';
+        el.style.zIndex=sn<-.05?1:4;el.style.opacity=(sn<-.05?.55+.45*(1+sn):1).toFixed(2);});
+      if(!rm)requestAnimationFrame(place);}
+    requestAnimationFrame(place);if(rm)window.addEventListener('resize',function(){place(0);});}
+  /* reveal */
+  document.documentElement.classList.add('js');
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -10% 0px'});els.forEach(function(e){io.observe(e);});}
+  else els.forEach(function(e){e.classList.add('in');});
+})();
+</script>
+
+</body>
+</html>
